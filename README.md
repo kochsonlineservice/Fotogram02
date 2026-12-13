@@ -6,7 +6,8 @@ Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
 
 | Desktop | Mobile |
 |:---:|:---:|
-| ![Fotogram Desktop](./fotogramm-desktop.png) | ![Fotogram Mobile](./fotogramm-mobile.png) |
+![Fotogram Desktop](./img/fotogramm-desktop.png)
+![Fotogram Mobile](./img/fotogramm-mobile.png)
 
 [🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/Fotogramm/index.html)
 
